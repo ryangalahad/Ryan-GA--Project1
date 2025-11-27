@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script defer src="app.js"></script>
+    <link rel="stylesheet" href="style.css" />
+    <title>Tap to kill Meme-Monster</title>
+    <style>
+      body {
+        background-color: rgb(195, 188, 188);
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Tap to kill the Meme-Monster!</h1>
+    <section class="scoreContainer">
+      <div class="scoreElement">Score:</div>
+      <div class="score">0</div>
+    </section>
+    <div class="levelContainer">
+      <div>Level:</div>
+      <div class="level">1</div>
+    </div>
+    <section class="monsterContainer">
+      <div class="floating-container"></div>
+      <div id = "dmg"></div>
+      <button id="clickStart">CLICK TO START GAME</button>
+      <button id="firstMonster"></button>
+      <button id="secondMonster"></button>
+      <button id="thirdMonster"></button>
+      <button id="fourthMonster"></button>
+      <button id="bossMonster"></button>
+      <div id="displaygameOver">GAME OVER</div>
+      <div id="displaygameWon">YOU WON!! (Score: 5)</div>
+    </section>
+    <div class="timerContainer">
+      <h3>Timer:</h3>
+      <h3 class="timer">30</h3>
+    </div>
+    <button class="reset">Reset</button>
+  </body>
+</html>

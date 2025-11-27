@@ -1,0 +1,152 @@
+h1 {
+  text-align: center;
+  font-size: 45px;
+  color: rgb(141, 2, 2);
+  font-weight: bold;
+  text-decoration: underline;
+  margin-top: -5px;
+}
+.timerContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 22px;
+}
+
+.levelContainer {
+  display: flex;
+  justify-content: row;
+  justify-content: center;
+  font-size: 30px;
+  color: rgb(195, 188, 188);
+  font-weight: bold;
+  margin-top: -5px;
+}
+
+.scoreContainer {
+  display: flex;
+  justify-content: row;
+  font-size: 33px;
+  background-color: black;
+  color: yellow;
+  width: 140px;
+  font-weight: bold;
+  margin-top: -7px;
+}
+.scoreElement {
+  margin-top: 10px;
+  margin-left: 10px;
+}
+.score {
+  margin-left: 10px;
+  font-size: 50px;
+}
+
+.monsterContainer {
+  display: flex;
+  justify-content: center;
+}
+
+#clickStart {
+  font-size: 35px;
+}
+
+#firstMonster {
+  display: none;
+  width: 380px;
+  height: 360px;
+  border: 4px solid black;
+  font-size: 100px;
+  background-image: url("https://i.chzbgr.com/full/10475836928/hE637A18B/leave-things-tomorrow-and-tomorrow-arrives");
+  background-size: 100%;
+  color: yellow;
+  margin-top: 10px;
+}
+
+#secondMonster {
+  display: none;
+  width: 450px;
+  height: 370px;
+  border: 4px solid greenyellow;
+  font-size: 100px;
+  background-image: url("https://img-9gag-fun.9cache.com/photo/ayNZwNW_700bwp.webp");
+  background-size: 100%;
+  color: yellow;
+  margin-top: 10px;
+}
+
+#thirdMonster {
+  display: none;
+  width: 475px;
+  height: 350px;
+  border: 4px solid blue;
+  font-size: 100px;
+  background-image: url("https://i.pinimg.com/736x/24/3b/c8/243bc8156c7b6b619abed4a6fb45baff.jpg");
+  background-size: 100%;
+  color: rgb(220, 14, 220);
+  margin-top: 10px;
+}
+
+#fourthMonster {
+  display: none;
+  width: 400px;
+  height: 350px;
+  border: 4px solid green;
+  font-size: 100px;
+  background-image: url("https://i.pinimg.com/736x/9d/17/93/9d1793bd57e4534d41ab9b4150e56596.jpg");
+  background-size: 100%;
+  color: rgb(255, 0, 0);
+  margin-top: 10px;
+}
+
+#bossMonster {
+  display: none;
+  width: 450px;
+  height: 370px;
+  border: 5px solid red;
+  font-size: 100px;
+  background-image: url("https://i.chzbgr.com/full/10420628736/h2B4958A8/al-will-take-all-jobs-unemployed-h");
+  background-size: 100%;
+  color: yellow;
+  margin-top: 6px;
+}
+
+#displaygameOver {
+  display: none;
+  width: 625px;
+  height: 150px;
+  background-color: black;
+  color: red;
+  font-size: 100px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+#displaygameWon {
+  display: none;
+  width: 665px;
+  height: 257px;
+  background-color: rgb(235, 238, 5);
+  color: red;
+  font-size: 105px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.reset {
+  height: 70px;
+  width: 70px;
+  border-radius: 50%;
+  background-color: black;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.reset:hover {
+  background-color: white;
+  color: black;
+  cursor: pointer;
+  transform: scale(1.1); /* optional: slight zoom */
+}
